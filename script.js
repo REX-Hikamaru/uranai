@@ -1,4 +1,4 @@
- const $=id=>document.getElementById(id),R=n=>Math.random()*n|0;
+const $=id=>document.getElementById(id),R=n=>Math.random()*n|0;
 let S={bgm:40,se:60,mo:true,club:false};try{Object.assign(S,JSON.parse(localStorage.mf||'{}'))}catch(e){}
 const save=()=>{try{localStorage.mf=JSON.stringify(S)}catch(e){}};
 /* 音 */
